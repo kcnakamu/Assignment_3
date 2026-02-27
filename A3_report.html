@@ -1,0 +1,180 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	<title>Vis & Society Assignment 3</title>
+	<link rel="stylesheet" href="https://vis-society.github.io/assignments/report.css" />
+</head>
+
+<body>
+	<header>
+		<h1>
+			<small>Assignment 3</small>
+			Visualization Critique & Redesign
+		</h1>
+
+		<p>
+			<strong>Karen Nakamura</strong> — <em>kcnakamu@mit.edu</em>
+		</p>
+	</header>
+
+	<main>
+		<section>
+			<h2>Reading & Critique</h2>
+
+			<figure>
+				<img src="https://vis-society.github.io/assets/imgs/covid-spiral.png" alt="" />
+			</figure>
+
+			<p>
+				Insights about the data/visualization:
+			</p>
+
+			<ul>
+				<li>Overall, there are trying to show the pattern of new Covid-19 cases in the US. One full circle represents one full year, and it is split into 12 areas to represent the months.</li>
+				<li>It looks like the red area is symmetrical across the black line, meaning that only the width matters. This is supported by the legend. </li>
+				<li>The widest part of the visualization denotes the peak in new Covid-19 cases. If there is a sharp increase in width, there was a sharp increase in new cases, and vice versa. We can see that there was an increase in cases
+					starting November 2020 to February 2021, August 2021 to November 2021, and a huge increase in January 2022. 
+				</li>
+			</ul>
+
+			<p>
+				Design Critique:
+			</p>
+
+			<p>
+				I will begin with the good things about this visualziation. It is easy to understand that the visualization is about the cases because of the legend. We can clearly see which time periods had the highest number of new cases
+				without needing to crunch numbers. The arrows helped direct me in the direction I should read the visualization. I also thought that it was very clever that they used this circular swirl to represent continuity and annual cycles. It is relatively easy for me to figure out and compare the same month for 
+				different years by following the dashed axis. That being said, this swirl design is a major source of confusion. 
+			</p>
+			<p>
+				Because the radius is increasing as time goes on, it also increases the distance for each month. Take the month of January for example. The length for 2021 is almost 3 times longer than that of 2020, which can lead to misleading patterns because 
+				the same trend might look sharper for 2020. Thus, it is not maintaining a 1:1 comparison between the years, which is the main point of this visualization. 
+				Additionally, using the width of the red shaded area as the main measurement makes it very difficult to understand the exact number of cases and compare numbers between the years. It looks like December 2021 has the same width as September 2021, but I can be far off. 
+				
+				There are also labeling issues that make this visualization less readable. Because the months are spaced out, I have to think for a second which line corresponds to which month. The "7-day average" label can also be better placed. I initially thought that 
+				that specific section was the 7-day average. Overall, this visualization is good at getting the general idea of new Covid-19 cases but is not made to make specific quantification or comparisons. 
+			</p>
+		</section>
+
+		<section>
+			<h2>Visualization Sketches</h2>
+
+      <figure>
+				<img src="images/sketch1.jpeg" alt="Line Chart of 2020 vs 2021 Covid Cases" />
+				<figcaption>
+					Line Chart of New Covid Cases (2020 vs 2021)
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 1:
+			</p>
+
+			<ul>
+				<li>Motivation: I wanted to sketch to better capture the trends across years because it was very difficult to visualize the general trend from the original visualization. I decided to use a line chart because it is good at visualizing
+					trend lines, and I specifically focused on 2020 and 2021 because those were the main two years included in the original chart.
+				</li>
+				<li>
+					Execution: I decided to add lines to denote the average because I thought that it would be nice to have a quick statistic to compare between the two years.
+					It came out the way I envisioned it to, and I liked how it was much easier to see when the trend line intersected. I did not have space to write every single month,
+					but the idea would be to have all 12 months on the X-axis for easy recall. I had access to a red and black pen, so I used it to clarify the difference between the two years, but 
+					in practice, I would use colors that are more neutral unless we are telling a specific story. 
+					However, it lost the continuity aspect of the spiral chart, as well as the eye-catching design. 
+				</li>
+				<li>Next steps: I wanted to go back to the original idea, because uniqueness is also a big factor of making visualizations that have an impact. The line chart is good for what it is,
+					but I wanted to make a visualization that told a story. 
+				</li>
+			</ul>
+
+			<figure>
+				<img src="images/sketch2.jpeg" alt="Two Circular Charts of 2020 vs 2021 Covid Cases" />
+				<figcaption>
+					A circular chart illustrating the annual trend of new Covid-19 cases for 2020 and 2021
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 2:
+			</p>
+
+			<ul>
+				<li>Motivation: As mentioned above, I wanted to create a visualization that retained the characteristics of the original spiral chart. The biggest flaw of the original figure was 
+					the increasing length of each month as time passed. To keep it consistent between all months, I turned the spiral into a circle. I thought that this would preserve the 
+					narrative that an year was a cycle and a continuous trend. I debated between having 2020 and 2021 on a joint axis, but I ended up keeping them seperate to prevent overplotting. 
+				</li>
+				<li>Execution: Although it fixed the main issue, it introduced more issues. I tried to illustrate the continuity by adding a dotted line, but I don't think that relationship is clear for most viewers. 
+					I can label it to make it more clear, but it will take attention away from the main message of this visualization. On top of that, this chart doesn't solve any of the other
+					critiques of the original chart. It is very hard to get a general year-to-year trend because I have to turn a circle into a straight line in my head. Using the width of the shaded area makes it very hard to 
+					get a good estimate of the number of new cases, and comparisons between years and months are difficult. 
+				</li>
+				<li>Next Steps: The main message isn't that the years are circles (we all know that). It's about showing the Covid-19 trend across months and how the cases fluctuate unpredictably. 
+					Thus, for the next sketch, I wanted to explore another horizontal and vertical X-Y axis figure. I believed that this will allow viewers to spend their time understanding 
+					the data and not the figure itself, because it is a standard figure structure. 
+				</li>
+			</ul>
+
+			<figure>
+				<img src="images/sketch3.jpeg" alt="Shaded Line Chart of New Covid-19 Cases" />
+				<figcaption>
+					Shaded Line Chart of New Covid-19 Cases for 2020 and 2021
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 3:
+			</p>
+
+			<ul>
+				<li>Motivation: I wanted to create a visualization that was more unique than a line chart but was easy to understand. I like area charts because it puts the focus on the area underneath the line, which for this case
+					would denote the total number of Covid-19 cases. I chose to mirror the 2020 trend to prevent overplotting. However, that creates distance and makes direct comparison between 2020 and 2021 difficult. 
+					Thus, I decided to add another trend line that illustrates the difference between new Covid-19 cases between 2021 and 2020. This way, viewers can understand the overall trend while having specific comparisons between 
+					each year.
+				</li>
+				<li>Execution: It is an improvement over sketch 2, but there are many areas of improvement. First, although it made sense when planning, I realized that the difference line doesn't serve a significant purpose. 
+					The line is most meaningful when it is at the highest and lowest point and when it hits 0. However, all of those informations can be annotated into a line graph. Although I annotated this figure to help the readers, 
+					there are much more simpler and clearer ways to convey the same message.
+				</li>
+				<li>Next steps: Line graph seems to be the best choice to illustrate the general trend of new Covid-19 cases. I did want to find a way to incorporate the shading because the integral (area under the curve) is very meaningful in this data. </li>
+			</ul>
+		</section>
+
+		<section>
+			<h2>Final Visualization Design</h2>
+      
+			<figure>
+				<img src="images/final-vis.png" alt="" />
+				<figcaption>
+					Line Chart of New Covid-19 Cases (2020,2021) with Shaded Difference Areas
+				</figcaption>
+			</figure>
+
+		</section>
+
+		<section>
+			<h2>Final Writeup</h2>
+
+			<p>
+				Before making this visualization, I stopped to think about what the true message the original visualization wanted to convey. The main takeaway I got from the figure was that Covid-19 had such a 
+				unique distribution. There did not seem to be any specific trends, and for each year, the Covid-19 cases spiked at difference months. Another takeaway was that 2021 had way more new cases than 2020. 
+				Those two insights are critical because it is easy to assume that there was the highest number of cases at the start of the pandemic. Thus, I wanted my final visualization to have the same key takeaways. 
+			</p>
+			<p>
+				To do so, I combined what worked from both sketch 1 and sketch 2. I used a line graph as the base visualization because it is very effective in illustrating trends. Yellow and blue was used because those were distinct but neutral colors. Next, I shaded in the region between the two lines to illustrate the difference in the number of new cases between 2020 and 2021.
+				I utilized the same color as the majority year to fill the area. This way, viewers can immediately see that the yellow/orange shaded area is larger than the blue shaded area. Then, using the area annotiations, they can come to a conclusion that 2021 had much more cases than 2020. 
+				I also added a dotted line to show the average number of new cases for each year. This gives another data point for comparison and enforces the idea that this visualization is for comparing the distribution between two years. 
+				I debated whether to add annotations on the biggest difference between 2020 and 2021 in terms of new Covid-19 cases (idea from sketch 3), but I opted out because it doesn't add much information: viewers can easily tell when and how much and knowing the exact number doesn't help them.
+
+				Finally, I added the title "2021 Covid-19 Cases Averaged 63% Higher than 2020" to further reinforce the story and set the context behind the design choices I made. 
+			</p> 
+
+			<p>
+				My final design addresses my original critique by transitioning from a circular/spiral chart to a standard X-Y axis chart. This allows for easy quantification and comparison of different dates and years because it is on a shared axis. Further, the X-Y axis
+				does not suffer from the potentially misleading and inconsistant axis spacing. I also added more labeling to make the visualization as easy to interpret as possible. Although my final visualization is not as creative and eye-catching as the original visualizations, the title, annotations, and shadings make up for it because they jointly tell a story.
+
+				I explored different tensions and tradeoffs during my sketches, but it was still difficult to come up with the final visualization. I got through them by thinking back to the visualization's main goal/message and whether
+				a specific design choice facilitates or distracts from it. 
+      </p>
+		</section>
+	</main>
+</body>
+</html>
